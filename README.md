@@ -83,6 +83,10 @@ A plain re-run of `install-harness.sh` will not overwrite an existing harness un
 - **Memory folder is missing.** The installer seeds it from `.opencode/memory.zip`. If you delete `.opencode/memory/`, re-run the installer, or extract the zip into `.opencode/` (not `.opencode/memory/` — the zip has a top-level `memory/` folder) before starting work. See INSTALL.md → Troubleshooting for the nested-memory case.
 - **Central mode is not connecting.** Confirm `memoryd` is running (`curl http://127.0.0.1:8787/healthz`), that `.opencode/bishop-memory.conf` sets `BISHOP_MEMORY_MODE=central`, and that you ran `.opencode/connect-bishop-memory.sh` and restarted opencode.
 
+## Written up
+
+How the crew works, and what went wrong on the way: [Building Bishop on maidens.co.za](https://maidens.co.za/blog/building-bishop/?mtm_campaign=github-readme&mtm_kwd=bishop-harness-opencode).
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
